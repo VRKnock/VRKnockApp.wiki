@@ -1,0 +1,1 @@
+[App Download](https://get.vrknock.app) [Server Download](https://get.vrknock.app/server)
